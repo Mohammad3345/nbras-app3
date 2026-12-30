@@ -1,0 +1,3025 @@
+{
+"subjects": [
+{
+"id": "bac2-arabic",
+"grade": "bac2",
+"title": "اللغة العربية",
+"emoji": "📖",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "مادة أساسية لجميع المسارات — 100 درجة",
+"track": "مواد أساسية",
+"desc": "ست وحدات (ثلاث في كل جزء): النصوص النثرية والشعرية مع قواعد نحوية مرتبطة بكل نص.",
+"books": [
+{
+"id": "bac2-arabic--arabic-eb-part1",
+"title": "كتاب اللغة العربية — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Arabic-EB-part1.pdf"
+},
+{
+"id": "bac2-arabic--arabic-eb-part2",
+"title": "كتاب اللغة العربية — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Arabic-EB-part2.pdf"
+},
+{
+"id": "bac2-arabic--story-ar-eb",
+"title": "قصة: من روائع الأدب العربي",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Story-Ar-EB.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [
+"mohamed-safwat",
+"mohamed-salah",
+"osama-ezzeldin",
+"reda-elfarouk",
+"walid-mohsen"
+],
+"units": [
+{
+"n": 1,
+"title": "الوحدة الأولى: العلم والضمير",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-arabic-u1-l1",
+"title": "العلم بين القانون والضمير"
+},
+{
+"id": "bac2-arabic-u1-l2",
+"title": "قواعد نحوية: الأسماء الخمسة"
+},
+{
+"id": "bac2-arabic-u1-l3",
+"title": "الخلق جوهر الفضيلة"
+},
+{
+"id": "bac2-arabic-u1-l4",
+"title": "العلم نور (نص شعري)"
+}
+]
+},
+{
+"n": 2,
+"title": "الوحدة الثانية: سلطان الكلمة الرقمية",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-arabic-u2-l1",
+"title": "التقنية وصناعة الرأي العام"
+},
+{
+"id": "bac2-arabic-u2-l2",
+"title": "قواعد نحوية: الممنوع من الصرف وعلل منعه"
+},
+{
+"id": "bac2-arabic-u2-l3",
+"title": "بين الذَّوْق والعقل"
+},
+{
+"id": "bac2-arabic-u2-l4",
+"title": "أثر الكلمة وحفظ اللسان (نص شعري)"
+}
+]
+},
+{
+"n": 3,
+"title": "الوحدة الثالثة: الإنسان وكرامته",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-arabic-u3-l1",
+"title": "حقوق الإنسان بين العالمية والخصوصية"
+},
+{
+"id": "bac2-arabic-u3-l2",
+"title": "قواعد نحوية: النعت والبدل والفرق بينهما"
+},
+{
+"id": "bac2-arabic-u3-l3",
+"title": "الحرية الفكرية"
+},
+{
+"id": "bac2-arabic-u3-l4",
+"title": "قواعد نحوية: العطف"
+},
+{
+"id": "bac2-arabic-u3-l5",
+"title": "يا أخي الإنسان (نص شعري)"
+}
+]
+},
+{
+"n": 4,
+"title": "الوحدة الرابعة: بناء الوعي",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-arabic-u4-l1",
+"title": "المرأة وبناء الدولة الحديثة"
+},
+{
+"id": "bac2-arabic-u4-l2",
+"title": "مصر الحقيقة والمرأة المصرية"
+},
+{
+"id": "bac2-arabic-u4-l3",
+"title": "أهواكَ يا وطني (نص شعري)"
+}
+]
+},
+{
+"n": 5,
+"title": "الوحدة الخامسة: فن التفاوض والقيادة",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-arabic-u5-l1",
+"title": "التفاوض… إستراتيجية القيادة الواعية"
+},
+{
+"id": "bac2-arabic-u5-l2",
+"title": "القيادة أمانة وعدل"
+},
+{
+"id": "bac2-arabic-u5-l3",
+"title": "دعوة إلى السلام (نص شعري)"
+}
+]
+},
+{
+"n": 6,
+"title": "الوحدة السادسة: الثقافة أسلوب حياة",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-arabic-u6-l1",
+"title": "المثقف في العصر الرقمي"
+},
+{
+"id": "bac2-arabic-u6-l2",
+"title": "الثقافة أداة لا حلية"
+},
+{
+"id": "bac2-arabic-u6-l3",
+"title": "غربة وحنين (نص شعري)"
+}
+]
+}
+]
+},
+{
+"id": "bac2-english",
+"grade": "bac2",
+"title": "اللغة الأجنبية الأولى (الإنجليزية)",
+"emoji": "🌍",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "مادة أساسية لجميع المسارات — 100 درجة",
+"track": "مواد أساسية",
+"desc": "",
+"books": [
+{
+"id": "bac2-english--eng-l1-eb-part1",
+"title": "English — Part 1",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Eng-L1-EB-Part1.pdf"
+},
+{
+"id": "bac2-english--eng-l1-eb-part2",
+"title": "English — Part 2",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Eng-L1-EB-Part2.pdf"
+},
+{
+"id": "bac2-english--eng-l1-eb-assessments-1",
+"title": "كتاب تقييمات اللغة الإنجليزية",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/EB-Assessments/Eng-L1-EB-Assessments-1.pdf"
+},
+{
+"id": "bac2-english--french-l1-eb-part1",
+"title": "اللغة الفرنسية (أجنبية أولى) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/French-L1-EB-part1.pdf"
+},
+{
+"id": "bac2-english--french-l1-eb-part2",
+"title": "اللغة الفرنسية (أجنبية أولى) — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/French-L1-EB-part2.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [
+"abdelhamid-hamed",
+"englishawy",
+"hanin-ahmed",
+"hassan-elnaggar",
+"hatem-samika",
+"mohamed-eldeeb"
+],
+"units": [
+{
+"n": 1,
+"title": "محاور الجزء الأول (Part 1)",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-english-u1-l1",
+"title": "Reading Comprehension"
+},
+{
+"id": "bac2-english-u1-l2",
+"title": "Vocabulary in Context"
+},
+{
+"id": "bac2-english-u1-l3",
+"title": "Grammar in Use"
+},
+{
+"id": "bac2-english-u1-l4",
+"title": "Writing: Paragraph & Essay"
+},
+{
+"id": "bac2-english-u1-l5",
+"title": "Listening & Speaking"
+}
+]
+},
+{
+"n": 2,
+"title": "محاور الجزء الثاني (Part 2)",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-english-u2-l1",
+"title": "Reading Comprehension"
+},
+{
+"id": "bac2-english-u2-l2",
+"title": "Vocabulary & Word Formation"
+},
+{
+"id": "bac2-english-u2-l3",
+"title": "Grammar Review"
+},
+{
+"id": "bac2-english-u2-l4",
+"title": "Writing: Reports & Letters"
+},
+{
+"id": "bac2-english-u2-l5",
+"title": "Listening & Speaking"
+}
+]
+}
+]
+},
+{
+"id": "bac2-history",
+"grade": "bac2",
+"title": "التاريخ المصري",
+"emoji": "🏛️",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "مادة أساسية لجميع المسارات — 100 درجة",
+"track": "مواد أساسية",
+"desc": "ستّ وحدات و24 درسًا من مصر القديمة حتى القضية الفلسطينية والسلام العالمي.",
+"books": [
+{
+"id": "bac2-history--egyptianhistory-ar-eb-part1",
+"title": "التاريخ الوطني (المصري) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/EgyptianHistory-Ar-EB-part1.pdf"
+},
+{
+"id": "bac2-history--egyptianhistory-ar-eb-part2",
+"title": "التاريخ الوطني (المصري) — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/EgyptianHistory-Ar-EB-part2.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ"
+],
+"teachers": [
+"ahmed-adel",
+"ibrahim-elbehairy",
+"ibrahim-ramadan",
+"mohamed-saad"
+],
+"units": [
+{
+"n": 1,
+"title": "الوحدة الأولى: مصر بين الماضي والحاضر",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-history-u1-l1",
+"title": "بناء الدولة المصرية واستمرارها عبر التاريخ"
+},
+{
+"id": "bac2-history-u1-l2",
+"title": "الدولة المصرية القديمة ومقاومة الاحتلال"
+},
+{
+"id": "bac2-history-u1-l3",
+"title": "التحولات الكبرى في مصر (العصر الوسيط)"
+},
+{
+"id": "bac2-history-u1-l4",
+"title": "التحولات الكبرى في مصر (العصر الحديث)"
+}
+]
+},
+{
+"n": 2,
+"title": "الوحدة الثانية: تحولات القوة وبناء الوعي بمصر في العصر الحديث والمعاصر",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-history-u2-l1",
+"title": "سياسات الاحتلال بمصر في العصر الحديث"
+},
+{
+"id": "bac2-history-u2-l2",
+"title": "صمود الشعب المصري ومقاومة الاحتلال"
+},
+{
+"id": "bac2-history-u2-l3",
+"title": "ثورة 23 يوليو والتحولات الكبرى في مصر"
+},
+{
+"id": "bac2-history-u2-l4",
+"title": "الهوية الوطنية في مواجهة الاستعمار الجديد"
+}
+]
+},
+{
+"n": 3,
+"title": "الوحدة الثالثة: مصر وقضايا التحرر الوطني في الوطن العربي وإفريقيا",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-history-u3-l1",
+"title": "حركات التحرر ضد الاحتلال الفرنسي والإيطالي في العالم العربي"
+},
+{
+"id": "bac2-history-u3-l2",
+"title": "حركات التحرر ضد الاحتلال البريطاني والإسباني"
+},
+{
+"id": "bac2-history-u3-l3",
+"title": "مرتكزات الدور المصري إقليميًا ودوليًا"
+},
+{
+"id": "bac2-history-u3-l4",
+"title": "دور مصر في دعم حركات التحرر الوطني"
+}
+]
+},
+{
+"n": 4,
+"title": "الوحدة الرابعة: الحرب العالمية الأولى والثانية وتحولات النظام الدولي",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-history-u4-l1",
+"title": "مقدمات الحرب العالمية الأولى"
+},
+{
+"id": "bac2-history-u4-l2",
+"title": "الحرب العالمية الأولى: المعارك الكبرى"
+},
+{
+"id": "bac2-history-u4-l3",
+"title": "مقدمات الحرب العالمية الثانية"
+},
+{
+"id": "bac2-history-u4-l4",
+"title": "من الحرب العالمية الثانية إلى الحرب الباردة"
+}
+]
+},
+{
+"n": 5,
+"title": "الوحدة الخامسة: مصر والقضية الفلسطينية",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-history-u5-l1",
+"title": "القضية الفلسطينية والتحولات الدولية حتى عام 1948"
+},
+{
+"id": "bac2-history-u5-l2",
+"title": "مصر والصراع العربي الإسرائيلي"
+},
+{
+"id": "bac2-history-u5-l3",
+"title": "حرب أكتوبر 1973 (ملحمة العبور والنصر)"
+},
+{
+"id": "bac2-history-u5-l4",
+"title": "مصر والقضية الفلسطينية بعد حرب أكتوبر 1973"
+}
+]
+},
+{
+"n": 6,
+"title": "الوحدة السادسة: السلام العالمي بين الواقع والمأمول",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-history-u6-l1",
+"title": "مفهوم السلام العالمي وتطوره"
+},
+{
+"id": "bac2-history-u6-l2",
+"title": "تحديات تحقيق السلام العالمي"
+},
+{
+"id": "bac2-history-u6-l3",
+"title": "المنظمات الدولية والإقليمية ودورها في حفظ السلام"
+},
+{
+"id": "bac2-history-u6-l4",
+"title": "دور مصر في دعم السلام العالمي"
+}
+]
+}
+]
+},
+{
+"id": "bac2-physics",
+"grade": "bac2",
+"title": "الفيزياء",
+"emoji": "⚛️",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الطب وعلوم الحياة (بديل الرياضيات) — 100 درجة",
+"track": "مسار الطب وعلوم الحياة",
+"desc": "جزءان: الميكانيكا والموجات، ثم الحرارة والكهرباء والمغناطيسية والفيزياء الكمية (45 درسًا).",
+"books": [
+{
+"id": "bac2-physics--physics-ar-eb-part1",
+"title": "كتاب الفيزياء — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Physics-Ar-EB-part1.pdf"
+},
+{
+"id": "bac2-physics--physics-ar-eb-part2",
+"title": "كتاب الفيزياء — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Physics-Ar-EB-part2.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"abdelmaaboud",
+"ahmed-baraka",
+"hossam-khalil",
+"mahmoud-magdy",
+"marwa-abdelsattar",
+"mohsen-elhussini"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: الميكانيكا",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-physics-u1-l1",
+"title": "متجهات السرعة والسرعة النسبية"
+},
+{
+"id": "bac2-physics-u1-l2",
+"title": "حركة المقذوفات الأفقية"
+},
+{
+"id": "bac2-physics-u1-l3",
+"title": "حركة المقذوفات بزاوية"
+},
+{
+"id": "bac2-physics-u1-l4",
+"title": "عزم القوة"
+},
+{
+"id": "bac2-physics-u1-l5",
+"title": "اتزان القوى"
+},
+{
+"id": "bac2-physics-u1-l6",
+"title": "القدرة والكفاءة"
+},
+{
+"id": "bac2-physics-u1-l7",
+"title": "كمية التحرك والدفع"
+},
+{
+"id": "bac2-physics-u1-l8",
+"title": "حفظ كمية الحركة"
+},
+{
+"id": "bac2-physics-u1-l9",
+"title": "كمية التحرك والطاقة الميكانيكية"
+},
+{
+"id": "bac2-physics-u1-l10",
+"title": "الحركة الدائرية المنتظمة والقوة المركزية"
+},
+{
+"id": "bac2-physics-u1-l11",
+"title": "الحركة الدائرية: الأفقية والرأسية"
+},
+{
+"id": "bac2-physics-u1-l12",
+"title": "قوانين كبلر والجاذبية الكونية"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: الحركة الاهتزازية والموجات",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-physics-u2-l1",
+"title": "الحركة التوافقية البسيطة"
+},
+{
+"id": "bac2-physics-u2-l2",
+"title": "البندول الزنبركي"
+},
+{
+"id": "bac2-physics-u2-l3",
+"title": "البندول البسيط"
+},
+{
+"id": "bac2-physics-u2-l4",
+"title": "الموجات الجيبية"
+},
+{
+"id": "bac2-physics-u2-l5",
+"title": "تداخل الموجات والموجات الموقوفة"
+},
+{
+"id": "bac2-physics-u2-l6",
+"title": "انكسار الموجات"
+},
+{
+"id": "bac2-physics-u2-l7",
+"title": "تداخل موجات الصوت"
+},
+{
+"id": "bac2-physics-u2-l8",
+"title": "تأثير دوبلر"
+},
+{
+"id": "bac2-physics-u2-l9",
+"title": "انكسار الضوء والانعكاس الكلي الداخلي"
+},
+{
+"id": "bac2-physics-u2-l10",
+"title": "العدسات والصور"
+},
+{
+"id": "bac2-physics-u2-l11",
+"title": "تجربة الشق المزدوج ليونج"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الأول: الغازات والحرارة",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-physics-u3-l1",
+"title": "قانون بويل–شارل"
+},
+{
+"id": "bac2-physics-u3-l2",
+"title": "معادلة الحالة للغاز المثالي (القانون العام للغازات)"
+},
+{
+"id": "bac2-physics-u3-l3",
+"title": "حركة جزيئات الغاز"
+},
+{
+"id": "bac2-physics-u3-l4",
+"title": "الطاقة الداخلية للغاز"
+},
+{
+"id": "bac2-physics-u3-l5",
+"title": "تغيرات حالة الغاز والحرارة والشغل"
+},
+{
+"id": "bac2-physics-u3-l6",
+"title": "السعة الحرارية المولية"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الثاني: الكهرباء الساكنة",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-physics-u4-l1",
+"title": "قانون كولوم"
+},
+{
+"id": "bac2-physics-u4-l2",
+"title": "المجال الكهربي"
+},
+{
+"id": "bac2-physics-u4-l3",
+"title": "الجهد الكهربي"
+},
+{
+"id": "bac2-physics-u4-l4",
+"title": "المجال الكهربائي المنتظم وفرق الجهد"
+},
+{
+"id": "bac2-physics-u4-l5",
+"title": "حركة الشحنات تحت تأثير قوة كهروستاتيكية"
+},
+{
+"id": "bac2-physics-u4-l6",
+"title": "المكثف"
+}
+]
+},
+{
+"n": 5,
+"title": "الفصل الثالث: التيار الكهربي والدوائر",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-physics-u5-l1",
+"title": "الأميتر والفولتميتر"
+},
+{
+"id": "bac2-physics-u5-l2",
+"title": "قانونا كيرشوف"
+}
+]
+},
+{
+"n": 6,
+"title": "الفصل الرابع: المغناطيسية والحث الكهرومغناطيسي",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-physics-u6-l1",
+"title": "المجال المغناطيسي الناتج عن تيار كهربي"
+},
+{
+"id": "bac2-physics-u6-l2",
+"title": "القوة المؤثرة على تيار كهربي بواسطة مجال مغناطيسي"
+},
+{
+"id": "bac2-physics-u6-l3",
+"title": "حركة الجسيمات المشحونة في مجال مغناطيسي"
+},
+{
+"id": "bac2-physics-u6-l4",
+"title": "الحث الكهرومغناطيسي"
+},
+{
+"id": "bac2-physics-u6-l5",
+"title": "الحث الذاتي"
+}
+]
+},
+{
+"n": 7,
+"title": "الفصل الخامس: الطبيعة الكمية للضوء والمادة",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-physics-u7-l1",
+"title": "الطبيعة الجسيمية للضوء"
+},
+{
+"id": "bac2-physics-u7-l2",
+"title": "الأشعة السينية"
+},
+{
+"id": "bac2-physics-u7-l3",
+"title": "موجات المادة"
+}
+]
+}
+]
+},
+{
+"id": "bac2-math",
+"grade": "bac2",
+"title": "الرياضيات",
+"emoji": "📐",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الطب وعلوم الحياة (بديل الفيزياء) — 100 درجة",
+"track": "مسار الطب وعلوم الحياة",
+"desc": "الجزء الأول: البراهين الجبرية، المتتابعات، الأعداد المركبة، والهندسة والمعادلات. الجزء الثاني بالفصول 5–8.",
+"books": [
+{
+"id": "bac2-math--mathematics-ar-eb-part1",
+"title": "كتاب الرياضيات — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Mathematics-Ar-EB-Part1.pdf"
+},
+{
+"id": "bac2-math--mathematics-ar-eb-part2",
+"title": "كتاب الرياضيات — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Mathematics-Ar-EB-Part2.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"ahmed-elfawakhry",
+"ahmed-essam",
+"hossam-shokry",
+"lotfy-zahran",
+"saad-abdelmawgood",
+"yalla-nafham"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: البراهين الجبرية",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-math-u1-l1",
+"title": "نظرية ذات الحدين ونظرية متعددة الحدود"
+},
+{
+"id": "bac2-math-u1-l2",
+"title": "قسمة كثيرات الحدود"
+},
+{
+"id": "bac2-math-u1-l3",
+"title": "التعبيرات النسبية"
+},
+{
+"id": "bac2-math-u1-l4",
+"title": "المتطابقات والبراهين"
+},
+{
+"id": "bac2-math-u1-l5",
+"title": "المتباينات"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: المتتابعات",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-math-u2-l1",
+"title": "المتتابعات الحسابية"
+},
+{
+"id": "bac2-math-u2-l2",
+"title": "المتتابعات الهندسية"
+},
+{
+"id": "bac2-math-u2-l3",
+"title": "التجميع"
+},
+{
+"id": "bac2-math-u2-l4",
+"title": "متتابعات متقدمة"
+},
+{
+"id": "bac2-math-u2-l5",
+"title": "علاقات التكرار والاستقراء"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الثالث: الأعداد المركّبة والمعادلات",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-math-u3-l1",
+"title": "العدد المركّب"
+},
+{
+"id": "bac2-math-u3-l2",
+"title": "المعادلات التربيعية"
+},
+{
+"id": "bac2-math-u3-l3",
+"title": "المعادلات ذات الدرجة العالية"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الرابع: الهندسة والمعادلات",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-math-u4-l1",
+"title": "أساسيات الهندسة الإحداثية"
+},
+{
+"id": "bac2-math-u4-l2",
+"title": "المثلثات والمستقيمات"
+},
+{
+"id": "bac2-math-u4-l3",
+"title": "الدوائر"
+}
+]
+},
+{
+"n": 5,
+"title": "الفصول 5–8 (الجزء الثاني)",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-math-u5-l1",
+"title": "مراجعة فصول الجزء الثاني كما في فهرس الكتاب"
+}
+]
+}
+]
+},
+{
+"id": "bac2-chemistry",
+"grade": "bac2",
+"title": "الكيمياء",
+"emoji": "🧪",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الهندسة وعلوم الحاسب (بديل البرمجة) — 100 درجة",
+"track": "مسار الهندسة وعلوم الحاسب",
+"desc": "حالات المادة والمحاليل، التغير والاتزان، الكيمياء غير العضوية، وكيمياء الكربون (4 فصول).",
+"books": [
+{
+"id": "bac2-chemistry--chemistry-ar-eb-part1",
+"title": "كتاب الكيمياء — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Chemistry-Ar-EB-part1.pdf"
+},
+{
+"id": "bac2-chemistry--chemistry-ar-eb-part2",
+"title": "كتاب الكيمياء — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Chemistry-Ar-EB-part2.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"abdallah-elgarf",
+"abdallah-elhabashy",
+"ehab-elsaid",
+"khaled-sakr",
+"mohamed-abdelgawad",
+"mohamed-hamed",
+"sameh-ibrahim"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: حالات المادة",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-chemistry-u1-l1",
+"title": "تغيرات الحالة"
+},
+{
+"id": "bac2-chemistry-u1-l2",
+"title": "اتزان السائل والبخار وضغط البخار"
+},
+{
+"id": "bac2-chemistry-u1-l3",
+"title": "مخططات الطور: النقطة الثلاثية والحرجة"
+},
+{
+"id": "bac2-chemistry-u1-l4",
+"title": "معادلة الغاز المثالي والكثافة والكتلة المولية"
+},
+{
+"id": "bac2-chemistry-u1-l5",
+"title": "قانون دالتون للضغوط الجزئية"
+},
+{
+"id": "bac2-chemistry-u1-l6",
+"title": "قانون راؤول وخواص المحاليل"
+},
+{
+"id": "bac2-chemistry-u1-l7",
+"title": "الضغط الأسموزي"
+},
+{
+"id": "bac2-chemistry-u1-l8",
+"title": "المخاليط الغروية والمعلقات"
+},
+{
+"id": "bac2-chemistry-u1-l9",
+"title": "البلورات الفلزية والأيونية"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: التغير والاتزان في المادة",
+"part": "الجزء الأول",
+"lessons": [
+{
+"id": "bac2-chemistry-u2-l1",
+"title": "التفاعلات الماصة والطاردة للحرارة والإنثالبي"
+},
+{
+"id": "bac2-chemistry-u2-l2",
+"title": "قانون هس"
+},
+{
+"id": "bac2-chemistry-u2-l3",
+"title": "الخلايا الجلفانية والبطاريات وتأكل الفلزات"
+},
+{
+"id": "bac2-chemistry-u2-l4",
+"title": "التحليل الكهربي وقوانين فاراداي"
+},
+{
+"id": "bac2-chemistry-u2-l5",
+"title": "سرعة التفاعل ونظرية التصادم"
+},
+{
+"id": "bac2-chemistry-u2-l6",
+"title": "الاتزان الكيميائي ومبدأ لوشاتيليه"
+},
+{
+"id": "bac2-chemistry-u2-l7",
+"title": "الاتزان الأيوني وحاصل الإذابة"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الثالث: الكيمياء غير العضوية",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-chemistry-u3-l1",
+"title": "الهيدروجين والغازات النبيلة"
+},
+{
+"id": "bac2-chemistry-u3-l2",
+"title": "الهالوجينات"
+},
+{
+"id": "bac2-chemistry-u3-l3",
+"title": "الأكسجين والكبريت"
+},
+{
+"id": "bac2-chemistry-u3-l4",
+"title": "النيتروجين والفوسفور"
+},
+{
+"id": "bac2-chemistry-u3-l5",
+"title": "الكربون والسيليكون"
+},
+{
+"id": "bac2-chemistry-u3-l6",
+"title": "الفلزات القلوية والقلوية الأرضية"
+},
+{
+"id": "bac2-chemistry-u3-l7",
+"title": "العناصر الانتقالية الرئيسية"
+},
+{
+"id": "bac2-chemistry-u3-l8",
+"title": "تفاعلات الترسيب وفصل الكاتيونات"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الرابع: كيمياء الكربون",
+"part": "الجزء الثاني",
+"lessons": [
+{
+"id": "bac2-chemistry-u4-l1",
+"title": "الروابط التساهمية والتهجين"
+},
+{
+"id": "bac2-chemistry-u4-l2",
+"title": "الألكانات"
+},
+{
+"id": "bac2-chemistry-u4-l3",
+"title": "الألكينات والألكاينات"
+},
+{
+"id": "bac2-chemistry-u4-l4",
+"title": "المركبات الأروماتية (البنزين)"
+},
+{
+"id": "bac2-chemistry-u4-l5",
+"title": "الكحولات والإيثرات والفينولات"
+},
+{
+"id": "bac2-chemistry-u4-l6",
+"title": "الألدهيدات والكيتونات"
+},
+{
+"id": "bac2-chemistry-u4-l7",
+"title": "الأحماض الكربوكسيلية والإسترات"
+},
+{
+"id": "bac2-chemistry-u4-l8",
+"title": "الأمينات"
+}
+]
+}
+]
+},
+{
+"id": "bac2-programming",
+"grade": "bac2",
+"title": "البرمجة والذكاء الاصطناعي",
+"emoji": "🤖",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الهندسة وعلوم الحاسب (بديل الكيمياء) — 100 درجة",
+"track": "مسار الهندسة وعلوم الحاسب",
+"desc": "سبع وحدات و23 درسًا: الذكاء الاصطناعي، الأمن السيبراني، تطبيقات الويب، البيانات، التعلم الآلي.",
+"books": [
+{
+"id": "bac2-programming--programming-artificialintelligence-ar-eb-part1",
+"title": "البرمجة والذكاء الاصطناعي — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Programming-ArtificialIntelligence-Ar-EB-part1.pdf"
+},
+{
+"id": "bac2-programming--programming-artificialintelligence-ar-eb-part2",
+"title": "البرمجة والذكاء الاصطناعي — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Programming-ArtificialIntelligence-Ar-EB-part2.pdf"
+}
+],
+"external": [
+"المعاصر",
+"الوسام"
+],
+"teachers": [
+"mindsoft"
+],
+"units": [
+{
+"n": 1,
+"title": "الوحدة 1: الذكاء الاصطناعي والتحول الاجتماعي",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "bac2-programming-u1-l1",
+"title": "تطور تكنولوجيا المعلومات والتحول الاجتماعي"
+},
+{
+"id": "bac2-programming-u1-l2",
+"title": "كيف يعمل الذكاء الاصطناعي"
+},
+{
+"id": "bac2-programming-u1-l3",
+"title": "الذكاء الاصطناعي في الحياة اليومية والصناعة"
+},
+{
+"id": "bac2-programming-u1-l4",
+"title": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي"
+}
+]
+},
+{
+"n": 2,
+"title": "الوحدة 2: الأمن الرقمي",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "bac2-programming-u2-l1",
+"title": "تقنيات التشفير والمصادقة"
+},
+{
+"id": "bac2-programming-u2-l2",
+"title": "تصميم أمان الشبكات"
+},
+{
+"id": "bac2-programming-u2-l3",
+"title": "الاستجابة للحوادث وإدارة المخاطر"
+}
+]
+},
+{
+"n": 3,
+"title": "الوحدة 3: تطبيقات الويب",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "bac2-programming-u3-l1",
+"title": "البنية العامة لتطبيقات الويب"
+},
+{
+"id": "bac2-programming-u3-l2",
+"title": "طرق اتصال تطبيقات الويب"
+},
+{
+"id": "bac2-programming-u3-l3",
+"title": "أساسيات تقنية الواجهة الأمامية"
+}
+]
+},
+{
+"n": 4,
+"title": "الوحدة 4: تصميم المواقع وتجربة المستخدم",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "bac2-programming-u4-l1",
+"title": "أنواع الوسائط وخصائصها"
+},
+{
+"id": "bac2-programming-u4-l2",
+"title": "تصميم المعلومات وتجربة المستخدم للمواقع"
+},
+{
+"id": "bac2-programming-u4-l3",
+"title": "طرق تقييم المواقع الإلكترونية"
+},
+{
+"id": "bac2-programming-u4-l4",
+"title": "عملية التحسين التكراري للمواقع"
+}
+]
+},
+{
+"n": 5,
+"title": "الوحدة 5: جمع البيانات ومعالجتها",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "bac2-programming-u5-l1",
+"title": "طرق جمع البيانات"
+},
+{
+"id": "bac2-programming-u5-l2",
+"title": "تنقية البيانات وتحويلها"
+},
+{
+"id": "bac2-programming-u5-l3",
+"title": "البيانات المفتوحة وواجهات برمجة التطبيقات"
+}
+]
+},
+{
+"n": 6,
+"title": "الوحدة 6: تحليل البيانات",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "bac2-programming-u6-l1",
+"title": "الاستدلال الإحصائي"
+},
+{
+"id": "bac2-programming-u6-l2",
+"title": "استخدام تحليل الانحدار وتقييمه"
+},
+{
+"id": "bac2-programming-u6-l3",
+"title": "تمثيل البيانات المرئي والتواصل"
+}
+]
+},
+{
+"n": 7,
+"title": "الوحدة 7: التعلم الآلي",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "bac2-programming-u7-l1",
+"title": "أساسيات التعلم الآلي"
+},
+{
+"id": "bac2-programming-u7-l2",
+"title": "الشبكات العصبية والتعلم العميق"
+},
+{
+"id": "bac2-programming-u7-l3",
+"title": "نماذج اللغة الكبيرة والذكاء الاصطناعي التوليدي"
+}
+]
+}
+]
+},
+{
+"id": "bac2-accounting",
+"grade": "bac2",
+"title": "المحاسبة",
+"emoji": "🧮",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الأعمال (بديل إدارة الأعمال) — 100 درجة",
+"track": "مسار الأعمال",
+"desc": "",
+"books": [
+{
+"id": "bac2-accounting--accuonting-ar-eb-part1",
+"title": "المحاسبة — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Accuonting-Ar-EB-Part1.pdf"
+},
+{
+"id": "bac2-accounting--accuonting-ar-eb-part2",
+"title": "المحاسبة — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Accuonting-Ar-EB-Part2.pdf"
+}
+],
+"external": [
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [],
+"units": []
+},
+{
+"id": "bac2-business",
+"grade": "bac2",
+"title": "إدارة الأعمال",
+"emoji": "💼",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الأعمال (بديل المحاسبة) — 100 درجة",
+"track": "مسار الأعمال",
+"desc": "",
+"books": [
+{
+"id": "bac2-business--business-ar-eb-part1",
+"title": "إدارة الأعمال — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Business-AR-EB-Part1.pdf"
+},
+{
+"id": "bac2-business--business-ar-eb-part2",
+"title": "إدارة الأعمال — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Business-AR-EB-Part2.pdf"
+}
+],
+"external": [
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [],
+"units": []
+},
+{
+"id": "bac2-psychology",
+"grade": "bac2",
+"title": "علم النفس",
+"emoji": "🧠",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الآداب والفنون (بديل اللغة الأجنبية الثانية) — 100 درجة",
+"track": "مسار الآداب والفنون",
+"desc": "",
+"books": [
+{
+"id": "bac2-psychology--psychology-eb-part1",
+"title": "علم النفس — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Psychology-EB-part1.pdf"
+},
+{
+"id": "bac2-psychology--psychology-eb-part2",
+"title": "علم النفس — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Psychology-EB-part2.pdf"
+}
+],
+"external": [
+"الأضواء",
+"البرهان",
+"سلاح التلميذ"
+],
+"teachers": [
+"ahmed-elhefnawy",
+"nader-george"
+],
+"units": []
+},
+{
+"id": "bac2-lang2",
+"grade": "bac2",
+"title": "اللغة الأجنبية الثانية",
+"emoji": "🗣️",
+"gradeLabel": "الصف الثاني الثانوي — البكالوريا المصرية",
+"role": "تخصص — مسار الآداب والفنون (بديل علم النفس) — 100 درجة",
+"track": "مسار الآداب والفنون",
+"desc": "الفرنسية والألمانية والإسبانية والإيطالية والصينية والإنجليزية. اختر لغتك من الكتب الرسمية.",
+"books": [
+{
+"id": "bac2-lang2--eng-l2-eb-part1",
+"title": "الإنجليزية (ثانية) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Eng-L2-EB-Part1.pdf"
+},
+{
+"id": "bac2-lang2--frensh-l2-eb-part1",
+"title": "الفرنسية (ثانية) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Frensh-L2-EB-part1.pdf"
+},
+{
+"id": "bac2-lang2--frensh-l2-eb-part2",
+"title": "الفرنسية (ثانية) — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Frensh-L2-EB-part2.pdf"
+},
+{
+"id": "bac2-lang2--german-l2-eb-part1",
+"title": "الألمانية (ثانية) — كتاب الطالب",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/german-L2-EB-Part1.pdf"
+},
+{
+"id": "bac2-lang2--spanish-l2-eb-part1",
+"title": "الإسبانية (ثانية) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Spanish-L2-EB-part1.pdf"
+},
+{
+"id": "bac2-lang2--italy-l2-eb-part1",
+"title": "الإيطالية (ثانية) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Italy-L2-EB-part1.pdf"
+},
+{
+"id": "bac2-lang2--chinese-l2-eb-part1",
+"title": "الصينية (ثانية) — الجزء الأول",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Chinese-L2-EB-part1.pdf"
+},
+{
+"id": "bac2-lang2--chinese-l2-eb-part2",
+"title": "الصينية (ثانية) — الجزء الثاني",
+"url": "https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Chinese-L2-EB-part2.pdf"
+}
+],
+"external": [
+"سلاح التلميذ"
+],
+"teachers": [
+"frenchawy",
+"hossameldin-mostafa",
+"mostafa-elsakka"
+],
+"units": []
+},
+{
+"id": "sec3-biology",
+"grade": "sec3",
+"title": "الأحياء",
+"emoji": "🧬",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "علمي علوم",
+"track": "علمي علوم",
+"desc": "سبعة فصول: الدعامة والحركة، التنسيق الهرموني، التكاثر، المناعة، DNA، تخليق البروتين، الأحياء وعلوم الأرض.",
+"books": [
+{
+"id": "sec3-biology--biology-arabic-sec3",
+"title": "كتاب الأحياء (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Biology_ARABIC_Sec3.pdf"
+},
+{
+"id": "sec3-biology--biology-english-sec3",
+"title": "Biology (English)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Biology_English_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"الوسام"
+],
+"teachers": [
+"abdelwahab-hamdy",
+"ahmed-elgohary",
+"amal-mounir",
+"mohamed-ayman",
+"mohamed-saleh"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: الدعامة والحركة",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u1-l1",
+"title": "الفصل الأول كاملًا: الدعامة والحركة"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: التنسيق الهرموني",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u2-l1",
+"title": "الفصل الثاني كاملًا: التنسيق الهرموني"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الثالث: التكاثر",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u3-l1",
+"title": "الفصل الثالث كاملًا: التكاثر"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الرابع: المناعة",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u4-l1",
+"title": "الفصل الرابع كاملًا: المناعة"
+}
+]
+},
+{
+"n": 5,
+"title": "الفصل الخامس: الحمض النووي DNA",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u5-l1",
+"title": "الفصل الخامس كاملًا: الحمض النووي DNA"
+}
+]
+},
+{
+"n": 6,
+"title": "الفصل السادس: الأحماض النووية وتخليق البروتين",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u6-l1",
+"title": "الفصل السادس كاملًا: الأحماض النووية وتخليق البروتين"
+}
+]
+},
+{
+"n": 7,
+"title": "الفصل السابع: الأحياء وعلوم الأرض",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-biology-u7-l1",
+"title": "الفصل السابع كاملًا: الأحياء وعلوم الأرض"
+}
+]
+}
+]
+},
+{
+"id": "sec3-physics",
+"grade": "sec3",
+"title": "الفيزياء",
+"emoji": "⚛️",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "علمي علوم وعلمي رياضة",
+"track": "علمي علوم وعلمي رياضة",
+"desc": "ثمانية فصول في وحدتين: الكهربية التيارية والكهرومغناطيسية، ثم مقدمة في الفيزياء الحديثة.",
+"books": [
+{
+"id": "sec3-physics--physics-arabic-sec3",
+"title": "كتاب الفيزياء (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_Arabic_Sec3.pdf"
+},
+{
+"id": "sec3-physics--physics-english-sec3",
+"title": "Physics (English)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_English_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"abdelmaaboud",
+"ahmed-baraka",
+"hossam-khalil",
+"mahmoud-magdy",
+"marwa-abdelsattar",
+"mohsen-elhussini"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: التيار الكهربي وقانون أوم وقانونا كيرشوف",
+"part": "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية",
+"lessons": [
+{
+"id": "sec3-physics-u1-l1",
+"title": "التيار الكهربي وقانون أوم"
+},
+{
+"id": "sec3-physics-u1-l2",
+"title": "قانونا كيرشوف"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: التأثير المغناطيسي للتيار الكهربي وأجهزة القياس",
+"part": "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية",
+"lessons": [
+{
+"id": "sec3-physics-u2-l1",
+"title": "المجال المغناطيسي للتيار الكهربي"
+},
+{
+"id": "sec3-physics-u2-l2",
+"title": "أجهزة القياس الكهربي"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الثالث: الحث الكهرومغناطيسي",
+"part": "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية",
+"lessons": [
+{
+"id": "sec3-physics-u3-l1",
+"title": "قانون فاراداي وقاعدة لنز"
+},
+{
+"id": "sec3-physics-u3-l2",
+"title": "المحول الكهربي"
+},
+{
+"id": "sec3-physics-u3-l3",
+"title": "الدينامو والمحرك الكهربي"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الرابع: دوائر التيار المتردد",
+"part": "الوحدة الأولى: الكهربية التيارية والكهرومغناطيسية",
+"lessons": [
+{
+"id": "sec3-physics-u4-l1",
+"title": "دوائر التيار المتردد"
+},
+{
+"id": "sec3-physics-u4-l2",
+"title": "دائرة الرنين"
+}
+]
+},
+{
+"n": 5,
+"title": "الفصل الخامس: ازدواجية الموجة والجسيم",
+"part": "الوحدة الثانية: مقدمة في الفيزياء الحديثة",
+"lessons": [
+{
+"id": "sec3-physics-u5-l1",
+"title": "التأثير الكهروضوئي"
+},
+{
+"id": "sec3-physics-u5-l2",
+"title": "ظاهرة كومبتون"
+}
+]
+},
+{
+"n": 6,
+"title": "الفصل السادس: الأطياف الذرية",
+"part": "الوحدة الثانية: مقدمة في الفيزياء الحديثة",
+"lessons": [
+{
+"id": "sec3-physics-u6-l1",
+"title": "أطياف الذرات"
+},
+{
+"id": "sec3-physics-u6-l2",
+"title": "الأشعة السينية"
+}
+]
+},
+{
+"n": 7,
+"title": "الفصل السابع: الليزر",
+"part": "الوحدة الثانية: مقدمة في الفيزياء الحديثة",
+"lessons": [
+{
+"id": "sec3-physics-u7-l1",
+"title": "مبدأ عمل الليزر وتطبيقاته"
+}
+]
+},
+{
+"n": 8,
+"title": "الفصل الثامن: الإلكترونيات الحديثة",
+"part": "الوحدة الثانية: مقدمة في الفيزياء الحديثة",
+"lessons": [
+{
+"id": "sec3-physics-u8-l1",
+"title": "أشباه الموصلات"
+},
+{
+"id": "sec3-physics-u8-l2",
+"title": "الترانزستور"
+},
+{
+"id": "sec3-physics-u8-l3",
+"title": "البوابات المنطقية"
+}
+]
+}
+]
+},
+{
+"id": "sec3-chemistry",
+"grade": "sec3",
+"title": "الكيمياء",
+"emoji": "🧪",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "علمي علوم وعلمي رياضة",
+"track": "علمي علوم وعلمي رياضة",
+"desc": "خمسة أبواب: العناصر الانتقالية، التحليل الكيميائي، الاتزان، الكيمياء الكهربية، والكيمياء العضوية.",
+"books": [
+{
+"id": "sec3-chemistry--chemistry-arabic-sec3",
+"title": "كتاب الكيمياء (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Chemistry_Arabic_Sec3.pdf"
+},
+{
+"id": "sec3-chemistry--chemistry-english-sec3",
+"title": "Chemistry (English)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Chemistry_English_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"abdallah-elgarf",
+"abdallah-elhabashy",
+"ehab-elsaid",
+"khaled-sakr",
+"mohamed-abdelgawad",
+"mohamed-hamed",
+"sameh-ibrahim"
+],
+"units": [
+{
+"n": 1,
+"title": "الباب الأول: العناصر الانتقالية",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-chemistry-u1-l1",
+"title": "التركيب الإلكتروني وحالات التأكسد والخواص"
+},
+{
+"id": "sec3-chemistry-u1-l2",
+"title": "الحديد: استخلاصه وسبائكه"
+}
+]
+},
+{
+"n": 2,
+"title": "الباب الثاني: التحليل الكيميائي",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-chemistry-u2-l1",
+"title": "التحليل الكيفي: الكشف عن الأيونات"
+},
+{
+"id": "sec3-chemistry-u2-l2",
+"title": "التحليل الكمي: حساب المقادير"
+}
+]
+},
+{
+"n": 3,
+"title": "الباب الثالث: الاتزان الكيميائي",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-chemistry-u3-l1",
+"title": "قانون فعل الكتلة وقاعدة لوشاتيلييه"
+},
+{
+"id": "sec3-chemistry-u3-l2",
+"title": "الاتزان الأيوني والرقم الهيدروجيني"
+},
+{
+"id": "sec3-chemistry-u3-l3",
+"title": "حاصل الإذابة"
+}
+]
+},
+{
+"n": 4,
+"title": "الباب الرابع: الكيمياء الكهربية",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-chemistry-u4-l1",
+"title": "الخلايا الجلفانية وجهود الأقطاب"
+},
+{
+"id": "sec3-chemistry-u4-l2",
+"title": "البطاريات وتآكل المعادن"
+},
+{
+"id": "sec3-chemistry-u4-l3",
+"title": "التحليل الكهربي وقانونا فاراداي"
+}
+]
+},
+{
+"n": 5,
+"title": "الباب الخامس: الكيمياء العضوية",
+"part": "الكتاب كاملًا",
+"lessons": [
+{
+"id": "sec3-chemistry-u5-l1",
+"title": "الهيدروكربونات"
+},
+{
+"id": "sec3-chemistry-u5-l2",
+"title": "الكحولات والفينولات"
+},
+{
+"id": "sec3-chemistry-u5-l3",
+"title": "الأحماض الكربوكسيلية والإسترات"
+}
+]
+}
+]
+},
+{
+"id": "sec3-math",
+"grade": "sec3",
+"title": "الرياضيات البحتة",
+"emoji": "📐",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "علمي رياضة",
+"track": "علمي رياضة",
+"desc": "قسمان: الجبر والهندسة الفراغية (4 وحدات)، والتفاضل والتكامل (3 وحدات).",
+"books": [
+{
+"id": "sec3-math--pure-mathematics-arabic-sec3",
+"title": "الرياضيات البحتة (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/pure_Mathematics_ARABIC_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"الوسام"
+],
+"teachers": [
+"ahmed-elfawakhry",
+"ahmed-essam",
+"hossam-shokry",
+"lotfy-zahran",
+"saad-abdelmawgood",
+"yalla-nafham"
+],
+"units": [
+{
+"n": 1,
+"title": "الجبر: نظرية ذات الحدين",
+"part": "الجبر والهندسة الفراغية",
+"lessons": [
+{
+"id": "sec3-math-u1-l1",
+"title": "نظرية ذات الحدين بأُس صحيح موجب"
+},
+{
+"id": "sec3-math-u1-l2",
+"title": "إيجاد الحد المشتمل على س^ك في مفكوك ذات الحدين"
+},
+{
+"id": "sec3-math-u1-l3",
+"title": "النسبة بين حدين متتاليين من المفكوك"
+}
+]
+},
+{
+"n": 2,
+"title": "الجبر: الأعداد المركبة",
+"part": "الجبر والهندسة الفراغية",
+"lessons": [
+{
+"id": "sec3-math-u2-l1",
+"title": "الصورة المثلثية للعدد المركب"
+},
+{
+"id": "sec3-math-u2-l2",
+"title": "نظرية ديموافر"
+},
+{
+"id": "sec3-math-u2-l3",
+"title": "الجذور التكعيبية للواحد الصحيح"
+}
+]
+},
+{
+"n": 3,
+"title": "الهندسة والقياس في بعدين وثلاثة أبعاد",
+"part": "الجبر والهندسة الفراغية",
+"lessons": [
+{
+"id": "sec3-math-u3-l1",
+"title": "النظام الإحداثي المتعامد في ثلاثة أبعاد"
+},
+{
+"id": "sec3-math-u3-l2",
+"title": "المتجهات في الفراغ"
+},
+{
+"id": "sec3-math-u3-l3",
+"title": "ضرب المتجهات"
+}
+]
+},
+{
+"n": 4,
+"title": "الخطوط المستقيمة والمستويات في الفراغ",
+"part": "الجبر والهندسة الفراغية",
+"lessons": [
+{
+"id": "sec3-math-u4-l1",
+"title": "معادلة المستقيم في الفراغ"
+},
+{
+"id": "sec3-math-u4-l2",
+"title": "معادلة المستوى في الفراغ"
+}
+]
+},
+{
+"n": 5,
+"title": "التفاضل: الاشتقاق وتطبيقاته",
+"part": "التفاضل والتكامل",
+"lessons": [
+{
+"id": "sec3-math-u5-l1",
+"title": "الاشتقاق الضمني والبارامتري"
+},
+{
+"id": "sec3-math-u5-l2",
+"title": "المشتقات العليا للدالة"
+},
+{
+"id": "sec3-math-u5-l3",
+"title": "مشتقات الدوال الأسية واللوغاريتمية"
+},
+{
+"id": "sec3-math-u5-l4",
+"title": "المعدلات الزمنية المرتبطة"
+}
+]
+},
+{
+"n": 6,
+"title": "التفاضل: سلوك الدالة ورسم المنحنيات",
+"part": "التفاضل والتكامل",
+"lessons": [
+{
+"id": "sec3-math-u6-l1",
+"title": "تزايد وتناقص الدوال"
+},
+{
+"id": "sec3-math-u6-l2",
+"title": "القيم العظمى والصغرى"
+},
+{
+"id": "sec3-math-u6-l3",
+"title": "دراسة المنحنيات"
+},
+{
+"id": "sec3-math-u6-l4",
+"title": "تطبيقات على القيم العظمى والصغرى"
+}
+]
+},
+{
+"n": 7,
+"title": "التكامل المحدد وتطبيقاته",
+"part": "التفاضل والتكامل",
+"lessons": [
+{
+"id": "sec3-math-u7-l1",
+"title": "تكامل الدوال الأسية واللوغاريتمية"
+},
+{
+"id": "sec3-math-u7-l2",
+"title": "طرق التكامل"
+},
+{
+"id": "sec3-math-u7-l3",
+"title": "التكامل المحدد"
+},
+{
+"id": "sec3-math-u7-l4",
+"title": "تطبيقات على التكامل المحدد"
+}
+]
+}
+]
+},
+{
+"id": "sec3-applied",
+"grade": "sec3",
+"title": "الرياضيات التطبيقية",
+"emoji": "⚙️",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "علمي رياضة",
+"track": "علمي رياضة",
+"desc": "الاستاتيكا (العزوم والقوى المستوية والازدواجات) والديناميكا (الحركة ونيوتن والشغل والطاقة).",
+"books": [
+{
+"id": "sec3-applied--applied-mathematics-arabic-sec3",
+"title": "الرياضيات التطبيقية (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/applied_Mathematics_ARABIC_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"المعاصر",
+"الوسام"
+],
+"teachers": [
+"ahmed-elfawakhry",
+"ahmed-essam",
+"hossam-shokry",
+"lotfy-zahran",
+"saad-abdelmawgood",
+"yalla-nafham"
+],
+"units": [
+{
+"n": 1,
+"title": "الاستاتيكا: العزوم",
+"part": "الاستاتيكا",
+"lessons": [
+{
+"id": "sec3-applied-u1-l1",
+"title": "عزم قوة بالنسبة لنقطة في نظام إحداثي ثنائي الأبعاد"
+}
+]
+},
+{
+"n": 2,
+"title": "الاستاتيكا: القوى المستوية",
+"part": "الاستاتيكا",
+"lessons": [
+{
+"id": "sec3-applied-u2-l1",
+"title": "محصلة القوى المتوازية المستوية"
+},
+{
+"id": "sec3-applied-u2-l2",
+"title": "اتزان مجموعة من القوى المستوية"
+}
+]
+},
+{
+"n": 3,
+"title": "الاستاتيكا: الازدواجات",
+"part": "الاستاتيكا",
+"lessons": [
+{
+"id": "sec3-applied-u3-l1",
+"title": "الازدواجات"
+},
+{
+"id": "sec3-applied-u3-l2",
+"title": "الازدواج المحصل"
+}
+]
+},
+{
+"n": 4,
+"title": "الديناميكا: الحركة في خط مستقيم",
+"part": "الديناميكا",
+"lessons": [
+{
+"id": "sec3-applied-u4-l1",
+"title": "تفاضل وتكامل الدوال المتجهة"
+}
+]
+},
+{
+"n": 5,
+"title": "الديناميكا: تطبيقات على قوانين نيوتن",
+"part": "الديناميكا",
+"lessons": [
+{
+"id": "sec3-applied-u5-l1",
+"title": "حركة الأجسام متغيرة الكتلة أو العجلة"
+},
+{
+"id": "sec3-applied-u5-l2",
+"title": "حركة الأجسام المتصلة"
+},
+{
+"id": "sec3-applied-u5-l3",
+"title": "الدفع"
+}
+]
+},
+{
+"n": 6,
+"title": "الديناميكا: الشغل والطاقة والقدرة",
+"part": "الديناميكا",
+"lessons": [
+{
+"id": "sec3-applied-u6-l1",
+"title": "الشغل"
+},
+{
+"id": "sec3-applied-u6-l2",
+"title": "الطاقة"
+},
+{
+"id": "sec3-applied-u6-l3",
+"title": "القدرة"
+}
+]
+}
+]
+},
+{
+"id": "sec3-history",
+"grade": "sec3",
+"title": "التاريخ",
+"emoji": "🏛️",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "شعبة أدبي",
+"track": "شعبة أدبي",
+"desc": "من الحملة الفرنسية حتى ثورتي 25 يناير و30 يونيو.",
+"books": [
+{
+"id": "sec3-history--history-sec3",
+"title": "كتاب التاريخ",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ"
+],
+"teachers": [
+"ahmed-adel",
+"ibrahim-elbehairy",
+"ibrahim-ramadan",
+"mohamed-saad"
+],
+"units": [
+{
+"n": 1,
+"title": "الفصل الأول: الحملة الفرنسية على مصر والشام",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-history-u1-l1",
+"title": "الحملة الفرنسية على مصر والشام"
+}
+]
+},
+{
+"n": 2,
+"title": "الفصل الثاني: بناء الدولة الحديثة في مصر",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-history-u2-l1",
+"title": "بناء الدولة الحديثة في مصر"
+}
+]
+},
+{
+"n": 3,
+"title": "الفصل الثالث: مصر منذ الثورة العرابية حتى الحرب العالمية الأولى",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-history-u3-l1",
+"title": "مصر منذ الثورة العرابية حتى الحرب العالمية الأولى"
+}
+]
+},
+{
+"n": 4,
+"title": "الفصل الرابع: مصر بعد الحرب العالمية الأولى",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-history-u4-l1",
+"title": "مصر بعد الحرب العالمية الأولى"
+}
+]
+},
+{
+"n": 5,
+"title": "الفصل الخامس: التوسع الاستعماري في البلاد العربية",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-history-u5-l1",
+"title": "التوسع الاستعماري في البلاد العربية"
+}
+]
+},
+{
+"n": 6,
+"title": "الفصل السادس: مصر وقضايا العالم العربي المعاصر",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-history-u6-l1",
+"title": "مصر وقضايا العالم العربي المعاصر"
+}
+]
+},
+{
+"n": 7,
+"title": "الفصل السابع: ثورتا 25 يناير 2011 و30 يونيو",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-history-u7-l1",
+"title": "ثورتا 25 يناير 2011 و30 يونيو"
+}
+]
+}
+]
+},
+{
+"id": "sec3-geography",
+"grade": "sec3",
+"title": "الجغرافيا السياسية",
+"emoji": "🗺️",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "شعبة أدبي",
+"track": "شعبة أدبي",
+"desc": "الدولة ومقومات قوتها، الحدود السياسية، خريطة العالم السياسية، وموقع مصر وقناة السويس والأمن المائي.",
+"books": [
+{
+"id": "sec3-geography--geography-sec3",
+"title": "كتاب الجغرافيا السياسية",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Geography_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"سلاح التلميذ"
+],
+"teachers": [
+"ali-saleh",
+"hassan-kamal",
+"islam-elsaidy"
+],
+"units": [
+{
+"n": 1,
+"title": "الوحدة الأولى: مدخل لدراسة الجغرافيا السياسية والدولة",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-geography-u1-l1",
+"title": "مفهوم الجغرافيا السياسية وأهدافها"
+},
+{
+"id": "sec3-geography-u1-l2",
+"title": "مجالات الجغرافيا السياسية"
+},
+{
+"id": "sec3-geography-u1-l3",
+"title": "مفهوم الدولة وأنواع الدول"
+},
+{
+"id": "sec3-geography-u1-l4",
+"title": "عاصمة الدولة"
+}
+]
+},
+{
+"n": 2,
+"title": "الوحدة الثانية: مقومات قوة الدولة",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-geography-u2-l1",
+"title": "المقومات الطبيعية: الموقع"
+},
+{
+"id": "sec3-geography-u2-l2",
+"title": "المقومات الطبيعية: المساحة وشكل الدولة"
+},
+{
+"id": "sec3-geography-u2-l3",
+"title": "المقومات الطبيعية: التضاريس والمناخ والنبات الطبيعي"
+},
+{
+"id": "sec3-geography-u2-l4",
+"title": "المقومات البشرية: السكان"
+},
+{
+"id": "sec3-geography-u2-l5",
+"title": "المقومات البشرية: التركيب الاقتصادي والقوة العسكرية والتنظيمية"
+},
+{
+"id": "sec3-geography-u2-l6",
+"title": "النظام السياسي والانتخابي بالدولة"
+}
+]
+},
+{
+"n": 3,
+"title": "الوحدة الثالثة: الحدود السياسية",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-geography-u3-l1",
+"title": "الحدود السياسية: مفهومها وأهميتها ووظائفها"
+},
+{
+"id": "sec3-geography-u3-l2",
+"title": "أنواع الحدود السياسية"
+}
+]
+},
+{
+"n": 4,
+"title": "الوحدة الرابعة: خريطة العالم السياسية والمشكلات",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-geography-u4-l1",
+"title": "تطور خريطة العالم السياسية والمشكلات المرتبطة بها"
+},
+{
+"id": "sec3-geography-u4-l2",
+"title": "المشكلات الاقتصادية ذات البعد السياسي"
+},
+{
+"id": "sec3-geography-u4-l3",
+"title": "المشكلات الاجتماعية ذات البعد السياسي"
+}
+]
+},
+{
+"n": 5,
+"title": "الوحدة الخامسة: مصر جيوسياسيًا",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-geography-u5-l1",
+"title": "الموقع الجغرافي لمصر وأهميته السياسية"
+},
+{
+"id": "sec3-geography-u5-l2",
+"title": "مصر والأمن المائي ومشكلة نهر النيل"
+},
+{
+"id": "sec3-geography-u5-l3",
+"title": "قناة السويس وأهميتها الجيوسياسية"
+}
+]
+}
+]
+},
+{
+"id": "sec3-statistics",
+"grade": "sec3",
+"title": "الإحصاء",
+"emoji": "📊",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "شعبة أدبي",
+"track": "شعبة أدبي",
+"desc": "",
+"books": [
+{
+"id": "sec3-statistics--statistics-arabic-sec3",
+"title": "كتاب الإحصاء (عربي)",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Statistics_Arabic_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"سلاح التلميذ"
+],
+"teachers": [],
+"units": []
+},
+{
+"id": "sec3-arabic",
+"grade": "sec3",
+"title": "اللغة العربية",
+"emoji": "📖",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "مادة أساسية لجميع الشعب",
+"track": "مادة أساسية لجميع الشعب",
+"desc": "القراءة والنصوص الأدبية والبلاغة، مع كتاب مستقل للنحو والصرف وكتاب القصة (الأيام).",
+"books": [
+{
+"id": "sec3-arabic--arabic-language-sec3",
+"title": "كتاب اللغة العربية",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Sec3.pdf"
+},
+{
+"id": "sec3-arabic--arabic-language-story-sec3",
+"title": "اللغة العربية: القصة",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Story_Sec3.pdf"
+},
+{
+"id": "sec3-arabic--arabic-language-naho-sec3",
+"title": "القواعد الأساسية للنحو والصرف",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Arabic_language_NAHO_Sec3.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [
+"mohamed-safwat",
+"mohamed-salah",
+"osama-ezzeldin",
+"reda-elfarouk",
+"walid-mohsen"
+],
+"units": [
+{
+"n": 1,
+"title": "القراءة",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-arabic-u1-l1",
+"title": "إرادة التغيير"
+},
+{
+"id": "sec3-arabic-u1-l2",
+"title": "أبو الريحان البيروني"
+},
+{
+"id": "sec3-arabic-u1-l3",
+"title": "القدس مدينة عربية إسلامية"
+},
+{
+"id": "sec3-arabic-u1-l4",
+"title": "العلم في الإسلام"
+},
+{
+"id": "sec3-arabic-u1-l5",
+"title": "قيم إنسانية"
+}
+]
+},
+{
+"n": 2,
+"title": "الأدب والنصوص: النثر وفنونه",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-arabic-u2-l1",
+"title": "المقال"
+},
+{
+"id": "sec3-arabic-u2-l2",
+"title": "الرواية"
+},
+{
+"id": "sec3-arabic-u2-l3",
+"title": "القصة القصيرة"
+},
+{
+"id": "sec3-arabic-u2-l4",
+"title": "المسرحية"
+}
+]
+},
+{
+"n": 3,
+"title": "الأدب والنصوص: الشعر ومدارسه",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-arabic-u3-l1",
+"title": "مدرسة الإحياء والبعث"
+},
+{
+"id": "sec3-arabic-u3-l2",
+"title": "الاتجاه الوجداني"
+},
+{
+"id": "sec3-arabic-u3-l3",
+"title": "مدرسة الديوان"
+},
+{
+"id": "sec3-arabic-u3-l4",
+"title": "مدرسة أبوللو"
+},
+{
+"id": "sec3-arabic-u3-l5",
+"title": "شعراء المهجر"
+},
+{
+"id": "sec3-arabic-u3-l6",
+"title": "الواقعية والشعر الجديد"
+}
+]
+},
+{
+"n": 4,
+"title": "البلاغة",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-arabic-u4-l1",
+"title": "علم البيان: التشبيه"
+},
+{
+"id": "sec3-arabic-u4-l2",
+"title": "علم البيان: الاستعارة والمجاز والكناية"
+},
+{
+"id": "sec3-arabic-u4-l3",
+"title": "علم البديع: المحسنات المعنوية واللفظية"
+},
+{
+"id": "sec3-arabic-u4-l4",
+"title": "علم المعاني: الخبر والإنشاء والتوكيد"
+},
+{
+"id": "sec3-arabic-u4-l5",
+"title": "التجربة الشعرية والوحدة الفنية"
+}
+]
+},
+{
+"n": 5,
+"title": "النحو والصرف",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-arabic-u5-l1",
+"title": "النطق والإملاء"
+},
+{
+"id": "sec3-arabic-u5-l2",
+"title": "الأبنية: المشتقات والمصادر"
+},
+{
+"id": "sec3-arabic-u5-l3",
+"title": "النواسخ"
+},
+{
+"id": "sec3-arabic-u5-l4",
+"title": "إعراب الاسم: المفاعيل والحال والتمييز"
+},
+{
+"id": "sec3-arabic-u5-l5",
+"title": "إعراب الفعل"
+},
+{
+"id": "sec3-arabic-u5-l6",
+"title": "الأدوات"
+},
+{
+"id": "sec3-arabic-u5-l7",
+"title": "الممنوع من الصرف"
+}
+]
+},
+{
+"n": 6,
+"title": "القصة: الأيام (طه حسين)",
+"part": "الفصل الدراسي الثاني",
+"lessons": [
+{
+"id": "sec3-arabic-u6-l1",
+"title": "الأيام — الجزء الأول"
+},
+{
+"id": "sec3-arabic-u6-l2",
+"title": "الأيام — الجزء الثاني"
+}
+]
+}
+]
+},
+{
+"id": "sec3-english",
+"grade": "sec3",
+"title": "اللغة الإنجليزية (أجنبية أولى)",
+"emoji": "🌍",
+"gradeLabel": "الصف الثالث الثانوي — الثانوية العامة",
+"role": "مادة أساسية لجميع الشعب",
+"track": "مادة أساسية لجميع الشعب",
+"desc": "",
+"books": [
+{
+"id": "sec3-english--english-language-sec3-tr1",
+"title": "English Language — كتاب الطالب",
+"url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/English_language_Sec3_tr1.pdf"
+}
+],
+"external": [
+"الامتحان",
+"الأضواء",
+"المعاصر",
+"البرهان",
+"سلاح التلميذ",
+"الوسام"
+],
+"teachers": [
+"abdelhamid-hamed",
+"englishawy",
+"hanin-ahmed",
+"hassan-elnaggar",
+"hatem-samika",
+"mohamed-eldeeb"
+],
+"units": [
+{
+"n": 1,
+"title": "محاور الكتاب",
+"part": "الفصل الدراسي الأول",
+"lessons": [
+{
+"id": "sec3-english-u1-l1",
+"title": "Reading Comprehension"
+},
+{
+"id": "sec3-english-u1-l2",
+"title": "Vocabulary & Word Formation"
+},
+{
+"id": "sec3-english-u1-l3",
+"title": "Grammar & Language Functions"
+},
+{
+"id": "sec3-english-u1-l4",
+"title": "Writing: Essay, Report & Letters"
+},
+{
+"id": "sec3-english-u1-l5",
+"title": "Translation"
+},
+{
+"id": "sec3-english-u1-l6",
+"title": "Literature: The Story"
+}
+]
+}
+]
+}
+],
+"teachers": [
+{
+"slug": "mohamed-salah",
+"name": "أ. محمد صلاح",
+"channelName": "بسطهالك",
+"desc": "شرح النحو والبلاغة والأدب بأسلوب مبسّط ومجاني للمرحلة الثانوية.",
+"photo": "/teachers/mohamed-salah.jpg",
+"channelId": "UCC5eMEkMqiOHAyJllgD9mcw"
+},
+{
+"slug": "reda-elfarouk",
+"name": "أ. رضا الفاروق",
+"channelName": "قناة اللواء التعليمية",
+"desc": "من أشهر شارحي اللغة العربية على يوتيوب لطلاب الثانوية.",
+"photo": "/teachers/reda-elfarouk.jpg",
+"channelId": "UC7fHSfm6zxGJYC-P7RMzX7w"
+},
+{
+"slug": "osama-ezzeldin",
+"name": "أ. أسامة عز الدين",
+"channelName": "أسامة عز الدين",
+"desc": "شرح النصوص والنحو والبلاغة مع تدريبات مجانية.",
+"photo": "/teachers/osama-ezzeldin.jpg",
+"channelId": "UCddKUGeKEiT_kH0vb6QH2cg"
+},
+{
+"slug": "walid-mohsen",
+"name": "أ. وليد محسن",
+"channelName": "وليد محسن",
+"desc": "قناة متخصصة في اللغة العربية للثانوية العامة.",
+"photo": "/teachers/walid-mohsen.jpg",
+"channelId": "UC-o4Nbu_f9wtSXaeXdhIVLg"
+},
+{
+"slug": "mohamed-safwat",
+"name": "أ. محمد صفوت",
+"channelName": "محمد صفوت",
+"desc": "شرح مبسّط لقواعد النحو والأدب والنصوص.",
+"photo": "/teachers/mohamed-safwat.jpg",
+"channelId": "UC0Lvrc1aWXchqfHgYvHYnTQ"
+},
+{
+"slug": "hassan-elnaggar",
+"name": "أ. حسن النجار",
+"channelName": "Hassan Elnaggar",
+"desc": "شرح منهج اللغة الإنجليزية للثانوية بأسلوب سهل ومجاني.",
+"photo": "/teachers/hassan-elnaggar.jpg",
+"channelId": "UCyt3z4OF9Sv6CTb875I8zCg"
+},
+{
+"slug": "hanin-ahmed",
+"name": "م. حنين أحمد",
+"channelName": "Hanin Ahmed",
+"desc": "قواعد ومفردات وتدريبات على أسئلة الامتحان.",
+"photo": "/teachers/hanin-ahmed.jpg",
+"channelId": "UCOSetUdOCDzeB95ueEuR_uQ"
+},
+{
+"slug": "hatem-samika",
+"name": "أ. حاتم سميكة",
+"channelName": "حاتم سميكة",
+"desc": "شرح اللغة الإنجليزية ومراجعات للثانوية العامة.",
+"photo": "/teachers/hatem-samika.jpg",
+"channelId": "UCLHZSQcWCQznA72if-A46Rw"
+},
+{
+"slug": "mohamed-eldeeb",
+"name": "أ. محمد الديب",
+"channelName": "Mohamed Eldeeb",
+"desc": "شرح وحل تدريبات اللغة الإنجليزية.",
+"photo": "/teachers/mohamed-eldeeb.jpg",
+"channelId": "UC6TvfqCCSHY1NCppq8AXj0A"
+},
+{
+"slug": "englishawy",
+"name": "قناة إنجلشاوي",
+"channelName": "Englishawy",
+"desc": "شرح منظّم لمنهج الإنجليزية ومراجعات الوحدات.",
+"photo": "/teachers/englishawy.jpg",
+"channelId": "UCndPJfSCMRiJTI2QuCqjn_Q"
+},
+{
+"slug": "abdelhamid-hamed",
+"name": "أ. عبد الحميد حامد",
+"channelName": "Fullmark In English",
+"desc": "كورسات تأسيس ومراجعات شاملة في اللغة الإنجليزية.",
+"photo": "/teachers/abdelhamid-hamed.jpg",
+"channelId": "UCIV7mIjV0ECY9r7BfqgxBMg"
+},
+{
+"slug": "abdelmaaboud",
+"name": "أ. محمد عبد المعبود",
+"channelName": "Mr Mohamed AbdelMaaboud",
+"desc": "من أشهر قنوات الفيزياء المجانية للمرحلة الثانوية.",
+"photo": "/teachers/abdelmaaboud.jpg",
+"channelId": "UCuFTsaKokXaSn3LlbvA9tdg"
+},
+{
+"slug": "mahmoud-magdy",
+"name": "أ. محمود مجدي",
+"channelName": "Physics Society",
+"desc": "شرح ومراجعات الفيزياء مع حل مسائل متنوعة.",
+"photo": "/teachers/mahmoud-magdy.jpg",
+"channelId": "UCJVp97ImKXvNpfcFYHHMwDQ"
+},
+{
+"slug": "hossam-khalil",
+"name": "أ. حسام خليل",
+"channelName": "HKh Physics",
+"desc": "شرح الفيزياء وحل المسائل خطوة بخطوة.",
+"photo": "/teachers/hossam-khalil.jpg",
+"channelId": "UCE6-wNNLfYJnvsOFXvF33fw"
+},
+{
+"slug": "marwa-abdelsattar",
+"name": "م. مروة عبد الستار",
+"channelName": "Miss Marwa AbdelSattar",
+"desc": "شرح مبسّط للفيزياء مع أمثلة وتدريبات.",
+"photo": "/teachers/marwa-abdelsattar.jpg",
+"channelId": "UC6eL-HD095c7k7rERMhL40g"
+},
+{
+"slug": "mohsen-elhussini",
+"name": "أ. محسن الحسيني",
+"channelName": "Mohsen Elhussini",
+"desc": "شرح ومراجعات في الفيزياء للثانوية العامة.",
+"photo": "/teachers/mohsen-elhussini.jpg",
+"channelId": "UCar3_26OboOYi3bigRqtetQ"
+},
+{
+"slug": "ahmed-baraka",
+"name": "أ. أحمد بركة",
+"channelName": "Ahmed Baraka",
+"desc": "فيديوهات توضّح المفاهيم الفيزيائية وتصحح الأفكار الشائعة الخاطئة.",
+"photo": "/teachers/ahmed-baraka.jpg",
+"channelId": "UCdh_eanh0x804t8V77MtVxA"
+},
+{
+"slug": "khaled-sakr",
+"name": "أ. خالد صقر",
+"channelName": "Khaled Sakr",
+"desc": "شرح الكيمياء للثانوية العامة مجانًا مع حل تدريبات الاختيار من متعدد.",
+"photo": "/teachers/khaled-sakr.jpg",
+"channelId": "UClvucpj2qZ3OUM2not9YVpA"
+},
+{
+"slug": "mohamed-abdelgawad",
+"name": "أ. محمد عبد الجواد",
+"channelName": "محمد عبد الجواد",
+"desc": "قوائم تشغيل مرتبة على المنهج مع حل شيتات وامتحانات.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "abdallah-elgarf",
+"name": "أ. عبد الله الجرف",
+"channelName": "الجرف في الكيمياء",
+"desc": "شرح وتبسيط الكيمياء العضوية وغير العضوية.",
+"photo": "/teachers/abdallah-elgarf.jpg",
+"channelId": "UCA_03uwLaELkepwkNWyhdTw"
+},
+{
+"slug": "mohamed-hamed",
+"name": "أ. محمد حامد",
+"channelName": "الكيمياء مع محمد حامد",
+"desc": "شرح مبسّط للكيمياء للمرحلة الثانوية.",
+"photo": "/teachers/mohamed-hamed.jpg",
+"channelId": "UC2hZkd7C4iI3bBtkkqGRbOA"
+},
+{
+"slug": "sameh-ibrahim",
+"name": "أ. سامح إبراهيم",
+"channelName": "سامح إبراهيم",
+"desc": "قناة كبيرة لشرح الكيمياء مع قوائم تشغيل منظمة.",
+"photo": "/teachers/sameh-ibrahim.jpg",
+"channelId": "UCvnRgxW9hCk0k07doTkIEKw"
+},
+{
+"slug": "abdallah-elhabashy",
+"name": "أ. عبد الله الحبشي",
+"channelName": "Chemistry School",
+"desc": "شرح الكيمياء ومراجعات الأبواب.",
+"photo": "/teachers/abdallah-elhabashy.jpg",
+"channelId": "UCrMWE--Qns5odnnhibn4vpg"
+},
+{
+"slug": "ehab-elsaid",
+"name": "أ. إيهاب السعيد",
+"channelName": "إيهاب السعيد",
+"desc": "من أقدم القنوات التعليمية للكيمياء على يوتيوب.",
+"photo": "/teachers/ehab-elsaid.jpg",
+"channelId": "UC7Z9r7-hY85YDgPhn8j8x5g"
+},
+{
+"slug": "ahmed-elgohary",
+"name": "د. أحمد الجوهري",
+"channelName": "Ahmed ElGohary",
+"desc": "شرح الأحياء للثانوية العامة وكورسات تأسيس مجانية.",
+"photo": "/teachers/ahmed-elgohary.jpg",
+"channelId": "UCN6hQCg6tIs5x6CoYLwXlhQ"
+},
+{
+"slug": "mohamed-ayman",
+"name": "د. محمد أيمن",
+"channelName": "Mohamed Ayman",
+"desc": "شرح الأحياء ومراجعات ليالي الامتحان.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "amal-mounir",
+"name": "م. أمل منير",
+"channelName": "الأحياء مع أمل منير",
+"desc": "شرح مبسّط للأحياء مع التركيز على الرسومات.",
+"photo": "/teachers/amal-mounir.jpg",
+"channelId": "UCX3pJ2p60rs6-LdYlq-M5Qg"
+},
+{
+"slug": "mohamed-saleh",
+"name": "أ. محمد صالح",
+"channelName": "الموسوعة",
+"desc": "شرح الأحياء وحل الأسئلة بأسلوب منظّم.",
+"photo": "/teachers/mohamed-saleh.jpg",
+"channelId": "UCfHvABCAfDmzn85U8Z8QIaA"
+},
+{
+"slug": "abdelwahab-hamdy",
+"name": "د. عبد الوهاب حمدي",
+"channelName": "Doctor HOopa",
+"desc": "شرح الأحياء بطريقة مشوقة.",
+"photo": "/teachers/abdelwahab-hamdy.jpg",
+"channelId": "UCXceg9MyHvjO5qU8dN6ptow"
+},
+{
+"slug": "ahmed-elfawakhry",
+"name": "أ. أحمد الفواخري",
+"channelName": "ذاكر لي رياضيات",
+"desc": "شرح الرياضيات البحتة والتطبيقية للثانوية العامة.",
+"photo": "/teachers/ahmed-elfawakhry.jpg",
+"channelId": "UCwosrv5OsO8ex3wHlpuh76Q"
+},
+{
+"slug": "lotfy-zahran",
+"name": "م. لطفي زهران",
+"channelName": "Mr Lotfy Zahran",
+"desc": "تأسيس التفاضل والتكامل وحل مسائل الكتاب.",
+"photo": "/teachers/lotfy-zahran.jpg",
+"channelId": "UCuBEhySbnVUQhkWhQMCKsxA"
+},
+{
+"slug": "ahmed-essam",
+"name": "أ. أحمد عصام",
+"channelName": "أحمد عصام",
+"desc": "حلول أسئلة السنين السابقة وشرح المنهج.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "saad-abdelmawgood",
+"name": "أ. سعد عبد الموجود",
+"channelName": "Mr Saad Abdelmawgood",
+"desc": "شرح الرياضيات بأسلوب مبسّط.",
+"photo": "/teachers/saad-abdelmawgood.jpg",
+"channelId": "UC-koOi6Yn5YAdI7KGWgE8-g"
+},
+{
+"slug": "yalla-nafham",
+"name": "يلا نفهم Math",
+"channelName": "يلا نفهم Math",
+"desc": "قناة متخصصة في شرح الرياضيات للثانوية.",
+"photo": "/teachers/yalla-nafham.jpg",
+"channelId": "UCmTe6AzfR17JRCymQadVSOg"
+},
+{
+"slug": "hossam-shokry",
+"name": "أ. حسام شكري",
+"channelName": "حسام شكري",
+"desc": "شرح وحل تمارين الرياضيات.",
+"photo": "/teachers/hossam-shokry.jpg",
+"channelId": "UCADUGhUN9VRPoQ975aIWZPg"
+},
+{
+"slug": "mohamed-saad",
+"name": "أ. محمد سعد",
+"channelName": "قناة الباشا",
+"desc": "شرح التاريخ بالربط والتحليل مع تلخيصات مجانية.",
+"photo": "/teachers/mohamed-saad.jpg",
+"channelId": "UCXHlY1hgXWNWYuB7-zq4eNA"
+},
+{
+"slug": "ahmed-adel",
+"name": "أ. أحمد عادل",
+"channelName": "كلام مؤرخين",
+"desc": "شرح تاريخ مصر والعالم بأسلوب قصصي.",
+"photo": "/teachers/ahmed-adel.jpg",
+"channelId": "UCFRnk922CMuYcQACFBEomcg"
+},
+{
+"slug": "ibrahim-elbehairy",
+"name": "أ. إبراهيم بحيري",
+"channelName": "إبراهيم بحيري",
+"desc": "شرح مبسّط لمنهج التاريخ ومراجعات.",
+"photo": "/teachers/ibrahim-elbehairy.jpg",
+"channelId": "UCCV7HKPAc7F19M2W6nbdxjg"
+},
+{
+"slug": "ibrahim-ramadan",
+"name": "أ. إبراهيم رمضان",
+"channelName": "أنوبيس التاريخ",
+"desc": "شرح تاريخ الثانوية العامة والبكالوريا.",
+"photo": "/teachers/ibrahim-ramadan.jpg",
+"channelId": "UCTEa_TEX1XSExE5H6A9jviA"
+},
+{
+"slug": "islam-elsaidy",
+"name": "أ. إسلام الصعيدي",
+"channelName": "إسلام الصعيدي",
+"desc": "شرح الجغرافيا السياسية وتدريبات الخرائط.",
+"photo": "/teachers/islam-elsaidy.jpg",
+"channelId": "UCe3xkJxkZrrBdQYdY6q9nMw"
+},
+{
+"slug": "hassan-kamal",
+"name": "م. حسن كمال",
+"channelName": "حسن كمال",
+"desc": "ورش حل ومحاضرات تأسيسية للجغرافيا.",
+"photo": "/teachers/hassan-kamal.jpg",
+"channelId": "UCROl6e6ybPYt3DvTqawe4Hg"
+},
+{
+"slug": "ali-saleh",
+"name": "أ. علي صالح",
+"channelName": "مستر علي صالح",
+"desc": "شرح الجغرافيا ومراجعات الوحدات.",
+"photo": "/teachers/ali-saleh.jpg",
+"channelId": "UCfEatGedggk6hiOCc1pirxA"
+},
+{
+"slug": "ahmed-elhefnawy",
+"name": "أ. أحمد الحفناوي",
+"channelName": "أحمد الحفناوي",
+"desc": "شرح علم النفس والاجتماع والفلسفة والمنطق.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "nader-george",
+"name": "أ. نادر جورج",
+"channelName": "نادر جورج",
+"desc": "شرح مواد علم النفس والفلسفة.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "mindsoft",
+"name": "م. مصطفى محمد",
+"channelName": "مايندسوفت أكاديمي",
+"desc": "شرح دروس البرمجة والذكاء الاصطناعي للثانية بكالوريا — الفصل الأول مجاني على الموقع.",
+"photo": null,
+"channelId": null
+},
+{
+"slug": "frenchawy",
+"name": "قناة فرنشاوي",
+"channelName": "Frenchawy",
+"desc": "شرح اللغة الفرنسية للثانوية (أولى وثانية).",
+"photo": "/teachers/frenchawy.jpg",
+"channelId": "UC5jYshWV3aUGAnKeNWXBUHw"
+},
+{
+"slug": "mostafa-elsakka",
+"name": "أ. مصطفى السقا",
+"channelName": "مصطفى السقا",
+"desc": "شرح اللغة الفرنسية ومراجعات الامتحان.",
+"photo": "/teachers/mostafa-elsakka.jpg",
+"channelId": "UCHLeo93rnvN5EYqAQvqpbSQ"
+},
+{
+"slug": "hossameldin-mostafa",
+"name": "أ. حسام الدين مصطفى",
+"channelName": "Herr Hossam",
+"desc": "شرح اللغة الألمانية للثانوية.",
+"photo": "/teachers/hossameldin-mostafa.jpg",
+"channelId": "UCd9AIpBicGnLf0ULCbft5pg"
+},
+{
+"slug": "madrasetna",
+"name": "قناة مدرستنا",
+"channelName": "وزارة التربية والتعليم",
+"desc": "القناة الرسمية للوزارة على يوتيوب: دروس مجانية لكل المراحل حتى الصف الثالث الثانوي.",
+"photo": null,
+"channelId": null,
+"official": true,
+"url": "https://www.youtube.com/@madrasetnatv"
+}
+]
+}
